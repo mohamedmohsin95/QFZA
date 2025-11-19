@@ -118,7 +118,7 @@ class GenericTextField extends StatelessWidget {
       style: AppTextStyle.s14_w400(color: textColor??context.colors.black).copyWith(fontFamily: fontFamily),
       decoration: CustomInputDecoration(
         labelTxt: label,
-        hint: hint,
+        hintText: hint,
         prefIcon: prefixIcon,
         sufIcon: suffixIcon,
         enableColor: enableBorderColor,

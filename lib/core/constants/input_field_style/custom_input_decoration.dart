@@ -7,7 +7,7 @@ import 'package:base_structure/core/theme/text/app_text_style.dart';
 class CustomInputDecoration extends InputDecoration {
   final String lang;
   final String? labelTxt;
-  final String? hint;
+  final String? hintText;
   final Widget? prefIcon;
   final Widget? sufIcon;
   final Color? enableColor;
@@ -19,7 +19,7 @@ class CustomInputDecoration extends InputDecoration {
 
   const CustomInputDecoration(
       {required this.lang,
-      this.hint,
+      this.hintText,
       this.labelTxt,
       this.prefIcon,
       this.sufIcon,
@@ -56,8 +56,10 @@ class CustomInputDecoration extends InputDecoration {
   @override
   TextStyle get errorStyle => const AppTextStyle.s12_w400(color: AppColors.snackBarRedError);
 
-  @override
-  String? get hintText => hint;
+  // @override
+  // String? get hintText => hintText;
+
+  
 
   @override
   Widget? get label => labelTxt==null?super.label:Text(labelTxt??"",style: labelStyle,);
